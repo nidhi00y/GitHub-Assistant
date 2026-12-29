@@ -1,0 +1,7 @@
+langchain-google-genai
+langgraph
+dotenv
+google-genai
+mcp[cli]<2
+rich
+streamlit>=1.57
